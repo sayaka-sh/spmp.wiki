@@ -17,6 +17,11 @@
     - Similar to 'Play next', but allows you to select a position in the queue and add the song there directly
     - Automatically increments the insertion position when used, so the next song you add will be placed after the last (rather than before, as with 'Play next') 
 
+#### Multi-select
+- A multi-select mode can be started by long-pressing on any media item (song, artist, or playlist) from any screen
+- In multi-select mode, media items can be selected and unselected with a single tap
+- General actions like downloading and adding to a playlist can be performed, as well as some screen-specific actions such as removing from a playlist or removing/shuffling part of the song queue
+
 #### YouTube parity
 - Home feed (with filters support)
 - Song radio (also with filters support)
@@ -31,6 +36,7 @@
 - Pin any song, playlist, album, or artist to the top of the home feed
 - Disable specific recommendation feed rows (such as 'Listen again' and 'Quick picks') from options
 - Shows the feed's most common artists in a row at the top
+- When offline, the library page is displayed instead
 
 #### Connectivity
 - Customisable Discord rich presence (with image support) using [KizzyRPC](https://github.com/dead8309/KizzyRPC), with in-app login
@@ -50,6 +56,11 @@
     - Theme colour
     - Current song accent colour
     - System theme colour 
+
+#### Playlists
+- Playlists can be created locally and then, optionally, can be converted to a YouTube playlist on your account
+- Supports renaming, song add, remove, and reorder, and setting a custom image (currently only selectable from an added song)
+- Songs can be added from any screen from the long press menu, or by selecting multiple songs
 
 #### Other
 - UI theme editor
