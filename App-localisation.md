@@ -13,7 +13,7 @@ Standard Android-style app strings used for UI, stored in XML files contained in
 ### To add a new language
 Find the tag for the language [here](https://stackoverflow.com/a/7989085), and create a new 'values' directory inside 'assets', appended with the language tag. For example, the Korean values directory would be 'values-ko', or 'values-ko-KR' for South Korea Korean. Then create a 'strings.xml' in that directory and populate it with strings. You may want to copy an [existing strings.xml](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/resources/assets/values/strings.xml) for reference. 
 
-Strings marked as untranslatable should be ignored. If a string's usage is unclear, try searching for its key in the app's source code.
+Strings marked with `translatable="false"` should not be included in any strings.xml file except the main one in the blank `values` folder. If a string's usage is unclear, try searching for its key in the app's source code.
 
 <br>
 
