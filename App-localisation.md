@@ -11,7 +11,7 @@ SpMp has two types of localised strings: App strings and external strings.
 Standard Android-style app strings used for UI, stored in XML files contained in [shared/src/commonMain/resources/assets/](https://github.com/toasterofbread/spmp/tree/main/shared/src/commonMain/resources/assets/). Each language has its own 'values' directory under 'assets' containing a 'strings.xml' for the actual string data.
 
 ### To add a new language
-Find the tag for the language [here](https://stackoverflow.com/a/7989085), and create a new 'values' directory inside 'assets', appended with the language tag. For example, the Korean values directory would be 'values-ko', or 'values-ko-KR' for South Korea Korean. Then create a 'strings.xml' in that directory and populate it with strings. You may want to copy an [existing strings.xml](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/resources/assets/values/strings.xml) for reference. 
+Find the tag for the language [here](https://stackoverflow.com/a/7989085), and create a new 'values' directory inside 'assets', appended with the language tag. For example, the Korean values directory would be 'values-ko-KR'. Then create a 'strings.xml' in that directory and populate it with strings. You may want to copy an [existing strings.xml](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/resources/assets/values/strings.xml) for reference. 
 
 Strings marked with `translatable="false"` should not be included in any strings.xml file except the main one in the blank `values` folder. If a string's usage is unclear, try searching for its key in the app's source code.
 
@@ -30,8 +30,8 @@ When the app retrieves recommendations or song info from YouTube, it can only re
 
 ### To add a new language
 
-Find the tag for the language [here](https://stackoverflow.com/a/7989085), and add it to [Languages.kt](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/kotlin/com/toasterofbread/spmp/resources/uilocalisation/localised/Languages.kt) so that it can be referenced when defining strings. 
-Ex. to add Korean, just add the the following line: `val ko = getLanguage("ko")`.
+Find the tag for the language [here](https://stackoverflow.com/a/7989085), and add it to [UILanguages.kt](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/kotlin/com/toasterofbread/spmp/resources/uilocalisation/localised/UILanguages.kt) so that it can be referenced when defining strings. 
+Ex. to add Korean, just add the the following line: `val ko: String = "ko-KR"`.
 
 To localise an external string for a given language you must know what the value of that string is in that language. For example, if you wanted to localise the [YoutubeHomeFeed.kt](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/kotlin/com/toasterofbread/spmp/resources/uilocalisation/localised/YoutubeHomeFeed.kt) string for the "Listen again" row, you could go to the YouTube homepage with your language set to the language you want to add, and find the title text of the listen again row. If the key doesn't match exactly, the string will not be localised.
 
