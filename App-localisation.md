@@ -19,7 +19,7 @@ Strings marked with `translatable="false"` should not be included in any strings
 
 # External strings
 
-Because SpMp has separate UI and metadata languages, UI strings from YouTube must be converted back to the UI language using key-value pairs defined in [uilocalisation](https://github.com/toasterofbread/spmp/tree/main/shared/src/commonMain/kotlin/com/toasterofbread/spmp/resources/uilocalisation/localised).
+Because SpMp has separate UI and metadata languages, UI strings from YouTube must be converted back to the UI language using key-value pairs defined in [uistrings](https://github.com/toasterofbread/ytm-kt/tree/main/library/src/commonMain/kotlin/dev/toastbits/ytmkt/uistrings) on the ytm-kt repository.
 
 <details>
 <summary>Technical explanation</summary>
