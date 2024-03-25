@@ -30,10 +30,10 @@ When the app retrieves recommendations or song info from YouTube, it can only re
 
 ### To add a new language
 
-Find the tag for the language [here](https://stackoverflow.com/a/7989085), and add it to [UILanguages.kt](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/kotlin/com/toasterofbread/spmp/resources/uilocalisation/localised/UILanguages.kt) so that it can be referenced when defining strings. 
+Find the tag for the language [here](https://stackoverflow.com/a/7989085), and add it to [UILanguages.kt](https://github.com/toasterofbread/ytm-kt/blob/main/library/src/commonMain/kotlin/dev/toastbits/ytmkt/uistrings/localised/UILanguages.kt) so that it can be referenced when defining strings. 
 Ex. to add Korean, just add the the following line: `val ko: String = "ko-KR"`.
 
-To localise an external string for a given language you must know what the value of that string is in that language. For example, if you wanted to localise the [YoutubeHomeFeed.kt](https://github.com/toasterofbread/spmp/blob/main/shared/src/commonMain/kotlin/com/toasterofbread/spmp/resources/uilocalisation/localised/YoutubeHomeFeed.kt) string for the "Listen again" row, you could go to the YouTube homepage with your language set to the language you want to add, and find the title text of the listen again row. If the key doesn't match exactly, the string will not be localised.
+To localise an external string for a given language you must know what the value of that string is in that language. For example, if you wanted to localise the [YoutubeHomeFeed.kt](https://github.com/toasterofbread/ytm-kt/blob/main/library/src/commonMain/kotlin/dev/toastbits/ytmkt/uistrings/localised/YoutubeHomeFeed.kt) string for the "Listen again" row, you could go to the YouTube homepage with your language set to the language you want to add, and find the title text of the listen again row. If the key doesn't match exactly, the string will not be localised.
 
 SpMp external strings are defined in this format:
 
